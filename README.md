@@ -11,7 +11,8 @@ with rollback, production monitoring with drift detection, Docker images, and Lo
 | **Live app (UI + API)** | [SmearScan on Hugging Face](https://ndunge-mbithi-smearscan.hf.space/) |
 | **API docs (OpenAPI)** | [Interactive API documentation](https://ndunge-mbithi-smearscan.hf.space/docs) |
 | **Health** | [`/health`](https://ndunge-mbithi-smearscan.hf.space/health) · [`/ready`](https://ndunge-mbithi-smearscan.hf.space/ready) |
-| **Video walkthrough script** | [`docs/video_script.md`](docs/video_script.md) |
+| **Video Demos ** | [](https://www.loom.com/share/720c2ced2b6b49539a246489626ae761)|
+ | [](https://www.loom.com/share/8085627f44bd4701b1f46b670b3fbdb4) |
 | **Notebook** | [`notebook/malaria_cell_classification.ipynb`](notebook/malaria_cell_classification.ipynb) (executed, with outputs) |
 
 ---
