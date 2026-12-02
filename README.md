@@ -1,4 +1,6 @@
 # SmearScan — malaria parasite screening with a retrainable ML service
+**Video Demos ** | [](https://www.loom.com/share/720c2ced2b6b49539a246489626ae761)|
+ | [](https://www.loom.com/share/8085627f44bd4701b1f46b670b3fbdb4) |
 
 SmearScan classifies single red-blood-cell images from Giemsa-stained thin blood smears as **Parasitized** or
 **Uninfected**. It is a complete ML system: a reproducible data pipeline with a patient-level split, a transfer-learning
